@@ -2,7 +2,7 @@
 
 **Segunda** <br>
 [Abdome](https://www.youtube.com/watch?v=REaGIvzNjqk) + [[Poli Chinelo]]<br>
-[Pernas](https://www.youtube.com/watch?v=PBAN_OeKOAc) <br>
+[Pernas](https://www.youtube.com/watch?v=PBAN_OeKOAc) + [[Pulo para o alto e descer com negativo]]<br>
 [Braços](https://www.youtube.com/watch?v=JVPQttEwcKc) <br>
 
 **Terça** <br>
@@ -12,7 +12,7 @@
 
 **Quarta** <br>
 [Abdome](https://www.youtube.com/watch?v=REaGIvzNjqk) + [[Poli Chinelo]]<br>
-[Pernas](https://www.youtube.com/watch?v=PBAN_OeKOAc) <br>
+[Pernas](https://www.youtube.com/watch?v=PBAN_OeKOAc) + [[Pulo para o alto e descer com negativo]]<br>
 [Braços](https://www.youtube.com/watch?v=JVPQttEwcKc) <br>
 
 **Quinta** <br>
@@ -23,4 +23,6 @@
 **sexta** <br>
 [Abdome](https://www.youtube.com/watch?v=REaGIvzNjqk) + [[Poli Chinelo]]<br>
 [Trapezio](https://www.youtube.com/watch?v=xSeitkZgq2g) <br>
+[Pernas](https://www.youtube.com/watch?v=PBAN_OeKOAc) + [[Pulo para o alto e descer com negativo]]<br>
 [Fullbody](https://www.youtube.com/watch?v=aMTGSm4sSZ4) <br>
+
