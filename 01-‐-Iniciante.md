@@ -7,7 +7,7 @@
 
 **Terça** <br>
 [Abdome](https://www.youtube.com/watch?v=wHuZsYnNbd0) + [[Poli Chinelo]]<br>
-[Peito](https://www.youtube.com/watch?v=_V_-WW0o2W0) <br>
+[Peito](https://www.youtube.com/watch?v=MWs4E45Zg2w) <br>
 [Costas](https://www.youtube.com/watch?v=ICdzlG-iMSQ) <br>
 
 **Quarta** <br>
@@ -17,7 +17,7 @@
 
 **Quinta** <br>
 [Abdome](https://www.youtube.com/watch?v=wHuZsYnNbd0) + [[Poli Chinelo]]<br>
-[Peito](https://www.youtube.com/watch?v=_V_-WW0o2W0) <br>
+[Peito](https://www.youtube.com/watch?v=MWs4E45Zg2w) <br>
 [Costas](https://www.youtube.com/watch?v=ICdzlG-iMSQ) <br>
 
 **sexta** <br>
