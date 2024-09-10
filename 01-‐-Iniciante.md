@@ -8,7 +8,7 @@
 [Abdome](https://www.youtube.com/watch?v=REaGIvzNjqk) <br>
 
 **Terça** <br>
-[Peito]() <br>
+[Peito](https://www.youtube.com/watch?v=_V_-WW0o2W0) <br>
 [Costas]() <br>
 [Abdome]() <br>
 
