@@ -9,8 +9,8 @@
 
 **Terça** <br>
 [Peito](https://www.youtube.com/watch?v=_V_-WW0o2W0) <br>
-[Costas]() <br>
-[Abdome]() <br>
+[Costas](https://www.youtube.com/watch?v=ICdzlG-iMSQ) <br>
+[Abdome](https://www.youtube.com/watch?v=REaGIvzNjqk) <br>
 
 **Quarta** <br>
 [Pernas]() <br>
