@@ -1,5 +1,7 @@
 **Iniciante**
 
+[Curso calistenia - iniciante](https://ctcalisthenics.com/?utm_medium=paid&utm_source=fb&utm_id=23854814504710113&utm_content=120211951234680114&utm_term=120211951234670114&utm_campaign=23854814504710113&fbclid=IwY2xjawFUJdFleHRuA2FlbQEwAAEdcpuijRHlt4uC602Gjf1_e49mXvtZVREAQAUuyKdxrH6YH3S9XjX1bUuR_aem_favcvd2uJnY68NqHFiB9FQ) <br>
+
 **Segunda** <br>
 [Abdome](https://www.youtube.com/watch?v=REaGIvzNjqk) + [[Poli Chinelo]]<br>
 [Pernas](https://www.youtube.com/watch?v=PBAN_OeKOAc) + [[Pulo para o alto e descer com negativo]] + [[Resistencia costas na parede]]<br>
