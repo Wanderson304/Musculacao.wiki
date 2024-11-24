@@ -28,3 +28,7 @@
 [Pernas](https://www.youtube.com/watch?v=PBAN_OeKOAc) + [[Pulo para o alto e descer com negativo]] + [[Resistencia costas na parede]]<br>
 [Fullbody](https://www.youtube.com/watch?v=aMTGSm4sSZ4) <br>
 
+**Domingo**
+[Ombro]() <br>
+[Peito]() <br>
+
