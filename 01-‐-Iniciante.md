@@ -16,6 +16,7 @@
 [Abdome](https://www.youtube.com/watch?v=REaGIvzNjqk) + [[Poli Chinelo]]<br>
 [Pernas](https://www.youtube.com/watch?v=PBAN_OeKOAc) + [[Pulo para o alto e descer com negativo]] + [[Resistencia costas na parede]]<br>
 [Braços](https://www.youtube.com/watch?v=JVPQttEwcKc) <br>
+[Ombro]() <br>
 
 **Quinta** <br>
 [Abdome](https://www.youtube.com/watch?v=wHuZsYnNbd0) + [[Poli Chinelo]]<br>
